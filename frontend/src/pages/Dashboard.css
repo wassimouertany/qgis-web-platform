@@ -1,0 +1,118 @@
+/* Styles spécifiques au Dashboard - complète App.css */
+
+.sidebar-header {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #313244;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.user-info {
+  font-size: 0.875rem;
+  color: #a6adc8;
+}
+
+.btn-logout {
+  padding: 0.5rem 0.75rem;
+  background: #45475a;
+  color: #f38ba8;
+  border: 1px solid #585b70;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-logout:hover {
+  background: #585b70;
+}
+
+.maps-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.map-title {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.btn-delete {
+  padding: 0.25rem 0.5rem;
+  background: transparent;
+  color: #f38ba8;
+  border: 1px solid #f38ba8;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 0.2s;
+}
+
+.btn-delete:hover {
+  background: rgba(243, 139, 168, 0.2);
+}
+
+.guest-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.guest-form input {
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  background: #313244;
+  border: 1px solid #45475a;
+  border-radius: 8px;
+  color: inherit;
+}
+
+.guest-form button {
+  padding: 0.5rem 1rem;
+  background: #a6e3a1;
+  color: #1e1e2e;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.guest-form button:hover:not(:disabled) {
+  background: #94e2d5;
+}
+
+.guest-form button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.users-list-title {
+  margin: 1rem 0 0.75rem;
+  font-size: 0.9rem;
+  color: #89b4fa;
+}
+
+.users-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.user-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #313244;
+}
+
+.user-item:last-child {
+  border-bottom: none;
+}
